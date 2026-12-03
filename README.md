@@ -59,7 +59,8 @@ o	Bucket name
 o	AWS Region 
 
 o	Number/type of objects 
-<img width="1759" height="894" alt="image" src="https://github.com/user-attachments/assets/940c0d1f-0e21-4222-b03f-074ad49c731f" />
+<img width="1041" height="443" alt="image" src="https://github.com/user-attachments/assets/8cd5a486-ff27-499a-874c-01f9eefc4ba1" />
+
 
 
 
@@ -81,7 +82,7 @@ Record:
 
 •	OFF → Potential public-access risk 
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/3d0ace82-e3ef-41c2-bc52-31314c33bdc6" />
+<img width="1063" height="461" alt="image" src="https://github.com/user-attachments/assets/9b9c7035-5612-4412-ad9f-3e9eeb0ebf7d" />
 
 
 
@@ -101,8 +102,7 @@ Security purpose
 
 Versioning helps recover previous versions of objects after accidental deletion or modification.
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d23a2e32-54d9-4e31-82fd-ec90038c8163" />
-
+<img width="1048" height="461" alt="image" src="https://github.com/user-attachments/assets/9471458c-9c29-4551-b486-b3e1c4527a62" />
 
 
 Step 5: Check Default Encryption
@@ -124,10 +124,7 @@ Possible configurations include:
 Security purpose
 
 Encryption protects stored data from unauthorized disclosure.
-
-<img width="1920" height="1200" alt="4" src="https://github.com/user-attachments/assets/39c64738-a8e2-416c-95cd-44664a794c24" />
-
-
+<img width="1053" height="485" alt="image" src="https://github.com/user-attachments/assets/119b41cd-fc7b-43d5-9396-c5a0739c886c" />
 
 Step 6: Check Bucket Policy
 
@@ -147,7 +144,7 @@ Note
 
 A missing bucket policy is not automatically a vulnerability. Access may be controlled through IAM and other AWS security mechanisms.
 
-<img width="1920" height="1200" alt="5" src="https://github.com/user-attachments/assets/31be1f8f-d528-4eb8-b8db-cd60f22097f3" />
+<img width="1046" height="501" alt="image" src="https://github.com/user-attachments/assets/6a561647-e3e8-4a48-89db-285c19141068" />
 
 
 Step 7: Check Object Ownership and ACL
@@ -167,7 +164,8 @@ This means:
 
 •	Access is controlled using policies. 
 
-<img width="1920" height="1200" alt="6" src="https://github.com/user-attachments/assets/ccd599f2-8429-48c0-82c7-0c070c114b5a" />
+<img width="1033" height="487" alt="image" src="https://github.com/user-attachments/assets/1f58f4c9-6217-491b-aa9a-a22b46442519" />
+
 
 
 Step 8: Check Server Access Logging
@@ -186,7 +184,7 @@ Security purpose
 
 Logging helps investigate suspicious or unauthorized access to the bucket.
 
-<img width="1920" height="1200" alt="7" src="https://github.com/user-attachments/assets/99fb24c9-45bd-4ef2-a636-7d28b150f42d" />
+<img width="1071" height="498" alt="image" src="https://github.com/user-attachments/assets/aad57331-b02c-4d12-aa4e-30f5d169c757" />
 
 **PART B — AWS RISK ASSESSMENT**
 
